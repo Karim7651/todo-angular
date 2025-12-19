@@ -6,3 +6,8 @@ export interface TaskModel {
   dueDate: string;
   completed: boolean;
 }
+export interface NewTaskData {
+  title: string;
+  summary: string;
+  dueDate: string;
+}

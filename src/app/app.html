@@ -6,7 +6,7 @@
     <li>
       <!-- select is our custom event we defind using output -->
       <!-- event is the emitted value from the child component -->
-      <app-user [user]="user" (select)="onSelectUser($event)" />
+      <app-user [user]="user" (select)="onSelectUser($event)" [selected]="user.id === selectedUserId" />
     </li>
     }
   </ul>

@@ -1,9 +1,9 @@
-<div (click)="onSelectUser()">
-<!--events are wrapped in ()-->
-  <button >
+<app-card>
+  <!--events are wrapped in ()-->
+  <button (click)="onSelectUser()" [class.active]="selected">
     <!-- <img [src]="'/users/' + selectedUser.avatar" [alt]="selectedUser.name" /> -->
-     <img [src]="imagePath" [alt]="user.name" />
+    <img [src]="imagePath" [alt]="user.name" />
     <!-- <span>{{ selectedUser.name }}</span> using zone.js -->
-     <span>{{user.name}}</span> 
+    <span>{{ user.name }}</span>
   </button>
-</div>
+</app-card>
